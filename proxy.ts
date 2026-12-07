@@ -8,7 +8,7 @@ const PUBLIC_PATHS = [
   "/register",
   "/parent-portal",
   "/images/educenter-hero.png",
-  "/images/nB1w5is9AKQCaSU5X77jCYDld4ynjirQvsTeZX7v7EJn5Wd8fQ-sc3rlNcrP95coYUyeJf8tKDkwXmDBIqIeFg1PxU9n3FL5fopLHdriIaJFkDv3J4KMCYEkqFD8oC0T7cIJ-a-rWDuX1Fn5wRaTNqlK0n7vBVBlDPkAu-5rlpeScv.jfif",
+  "/images/educenter-auth.jpg",
 ];
 
 export function proxy(request: NextRequest) {

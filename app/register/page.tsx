@@ -99,7 +99,7 @@ export default function RegisterPage() {
       <div className="mx-auto grid min-h-screen max-w-[1600px] gap-5 p-3 sm:p-5 lg:grid-cols-[.9fr_1.1fr] lg:gap-7 lg:p-7">
         <section className="relative flex min-h-[230px] overflow-hidden rounded-[24px] bg-[#10275b] shadow-[0_22px_55px_rgba(14,36,87,.16)] sm:min-h-[285px] lg:min-h-[calc(100vh-56px)]">
           <Image
-            src="/images/nB1w5is9AKQCaSU5X77jCYDld4ynjirQvsTeZX7v7EJn5Wd8fQ-sc3rlNcrP95coYUyeJf8tKDkwXmDBIqIeFg1PxU9n3FL5fopLHdriIaJFkDv3J4KMCYEkqFD8oC0T7cIJ-a-rWDuX1Fn5wRaTNqlK0n7vBVBlDPkAu-5rlpeScv.jfif"
+            src="/images/educenter-auth.jpg"
             alt="طلاب يتعلمون ويستعدون لمستقبلهم"
             fill
             priority
